@@ -1,0 +1,52 @@
+{
+    "name": "Customer",
+    "type": "object",
+    "properties": {
+      "email": {
+        "type": "string",
+        "format": "email",
+        "description": "Customer email address"
+      },
+      "name": {
+        "type": "string",
+        "description": "Customer name"
+      },
+      "phone": {
+        "type": "string",
+        "description": "Customer phone number"
+      },
+      "payment_status": {
+        "type": "string",
+        "enum": [
+          "pending",
+          "completed",
+          "failed"
+        ],
+        "default": "pending",
+        "description": "Payment status"
+      },
+      "payment_amount": {
+        "type": "number",
+        "default": 45,
+        "description": "Payment amount in rupees"
+      },
+      "transaction_id": {
+        "type": "string",
+        "description": "Payment transaction ID"
+      },
+      "download_sent": {
+        "type": "boolean",
+        "default": false,
+        "description": "Whether download link has been sent"
+      },
+      "download_count": {
+        "type": "number",
+        "default": 0,
+        "description": "Number of times downloaded"
+      }
+    },
+    "required": [
+      "email",
+      "name"
+    ]
+  }
